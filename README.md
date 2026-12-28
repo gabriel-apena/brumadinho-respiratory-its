@@ -5,7 +5,7 @@ Code, aggregated data and results for the article *"Immediate and Sustained Chan
 Ecological study of respiratory hospitalizations (SIH/SUS) and deaths (SIM) in 33 municipalities of Minas Gerais, Brazil, 2013–2024, with generalized additive models (GAM) and interrupted time-series (ITS) negative binomial mixed models (glmmTMB).
 
 - Article DOI: [TO BE COMPLETED AFTER PUBLICATION]
-- Archived version of this repository (Zenodo): [DOI TO BE COMPLETED]
+- Archived version of this repository (Zenodo): https://doi.org/10.5281/zenodo.25727708
 
 ## Folder structure
 
