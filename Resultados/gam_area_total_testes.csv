@@ -1,0 +1,13 @@
+sistema;modelo;termo;edf;p;theta;phi_ar1
+Internações;Área de estudo;s(tempo);9,52159327247349;0,00000000000000e+00;55,1635611297008;NA
+Internações;Ordem de vizinhança;s(tempo);12,92289900851099;0,00000000000000e+00;52,9637988570675;NA
+Internações;Ordem de vizinhança;s(tempo):grupo_ordOrdem 1;4,38077492201001;0,00000000000000e+00;52,9637988570675;NA
+Internações;Ordem de vizinhança;s(tempo):grupo_ordOrdem 2;5,68886796736360;0,00000000000000e+00;52,9637988570675;NA
+Internações;Atividade de mineração;s(tempo);12,15630593876133;0,00000000000000e+00;58,5747146626795;NA
+Internações;Atividade de mineração;s(tempo):grupo_ordCom mineração;3,58929556724237;4,45737148035974e-06;58,5747146626795;NA
+Óbitos;Área de estudo;s(tempo);4,62946270911960;0,00000000000000e+00;58,5624067642865;NA
+Óbitos;Ordem de vizinhança;s(tempo);10,70472112071598;0,00000000000000e+00;64,2861676182353;NA
+Óbitos;Ordem de vizinhança;s(tempo):grupo_ordOrdem 1;2,70301652024706;3,59908416266453e-01;64,2861676182353;NA
+Óbitos;Ordem de vizinhança;s(tempo):grupo_ordOrdem 2;1,00045362392947;9,13896648817379e-01;64,2861676182353;NA
+Óbitos;Atividade de mineração;s(tempo);6,04802020735959;0,00000000000000e+00;58,2992495630256;NA
+Óbitos;Atividade de mineração;s(tempo):grupo_ordCom mineração;1,00068874207146;1,25194529279944e-01;58,2992495630256;NA

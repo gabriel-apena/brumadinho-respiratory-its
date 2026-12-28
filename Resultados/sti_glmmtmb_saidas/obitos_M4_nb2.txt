@@ -1,0 +1,31 @@
+ Family: nbinom2  ( log )
+Formula:          
+observados ~ tempo + rompimento + tempo_pos + pandemia + sen1 +  
+    cos1 + sen2 + cos2 + (1 | name_muni) + offset(log(esperados))
+Data: dados
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+  17468.9   17540.0   -8723.5   17446.9      4741 
+
+Random effects:
+
+Conditional model:
+ Groups    Name        Variance Std.Dev.
+ name_muni (Intercept) 0.02735  0.1654  
+Number of obs: 4752, groups:  name_muni, 33
+
+Dispersion parameter for nbinom2 family (): 47.9 
+
+Conditional model:
+              Estimate Std. Error z value Pr(>|z|)    
+(Intercept)  0.0703825  0.0367352   1.916  0.05537 .  
+tempo       -0.0004482  0.0004848  -0.925  0.35521    
+rompimento  -0.0800172  0.0300402  -2.664  0.00773 ** 
+tempo_pos    0.0053141  0.0007893   6.732 1.67e-11 ***
+pandemia    -0.2673125  0.0338190  -7.904 2.70e-15 ***
+sen1        -0.0166628  0.0099246  -1.679  0.09316 .  
+cos1        -0.1547770  0.0097073 -15.944  < 2e-16 ***
+sen2         0.0204480  0.0097575   2.096  0.03612 *  
+cos2         0.0579078  0.0097263   5.954 2.62e-09 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1

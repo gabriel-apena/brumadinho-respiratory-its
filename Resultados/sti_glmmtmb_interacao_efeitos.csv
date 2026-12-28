@@ -1,0 +1,41 @@
+desfecho;comparacao;familia;convergiu;grupo;termo;RR;IC95_inf;IC95_sup
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 0;tempo;0,991060093574321;0,982510650473575;0,999683930756493
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 1;tempo;0,996040981991915;0,993420335126311;0,998668542134559
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 2;tempo;0,998618026313358;0,996571537702504;1,000668717448041
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 0;rompimento;0,964517763053067;0,613859376896971;1,515484735196987
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 1;rompimento;0,906868314845790;0,791262990956449;1,039363839672500
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 2;rompimento;0,902781857805681;0,815807320702262;0,999028890892395
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 0;tempo_pos;1,027969146248658;1,013049009028624;1,043109026534113
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 1;tempo_pos;1,019038891012492;1,014570256297173;1,023527207653331
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 2;tempo_pos;1,011084852702922;1,007620499665395;1,014561116714842
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 0;pandemia;0,449336003003706;0,275629164088851;0,732516256988908
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 1;pandemia;0,673881339797896;0,581096266172479;0,781481634908695
+internacoes;Ordem de vizinhança;nb2;TRUE;Ordem 2;pandemia;0,791076255094405;0,708879997294476;0,882803357074022
+internacoes;Mineração;nb2;TRUE;Sem mineração;tempo;0,997802568319302;0,995347900996432;1,000263289195567
+internacoes;Mineração;nb2;TRUE;Com mineração;tempo;0,997079355546577;0,994855765111228;0,999307915902791
+internacoes;Mineração;nb2;TRUE;Sem mineração;rompimento;0,914324401990241;0,809771632774711;1,032376386426709
+internacoes;Mineração;nb2;TRUE;Com mineração;rompimento;0,894490735774741;0,801670320076424;0,998058249568927
+internacoes;Mineração;nb2;TRUE;Sem mineração;tempo_pos;1,013833462249103;1,009681793424849;1,018002202148758
+internacoes;Mineração;nb2;TRUE;Com mineração;tempo_pos;1,014993511825219;1,011191485274224;1,018809833795139
+internacoes;Mineração;nb2;TRUE;Sem mineração;pandemia;0,757736351273804;0,665095115357349;0,863281604065376
+internacoes;Mineração;nb2;TRUE;Com mineração;pandemia;0,723629167611614;0,642343360685172;0,815201345989976
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 0;tempo;1,004362504575693;0,996856492944918;1,011925034081408
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 1;tempo;0,998808861100599;0,996901147592639;1,000720225292316
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 2;tempo;1,000126497745306;0,998688935016007;1,001566129774191
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 0;rompimento;0,732261574704042;0,463861675628825;1,155963171695838
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 1;rompimento;0,925709861657827;0,822290081747023;1,042136792103727
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 2;rompimento;0,890365385314403;0,815088436857603;0,972594486093244
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 0;tempo_pos;1,004864614538846;0,992269295400223;1,017619811711525
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 1;tempo_pos;1,005557981716146;1,002426828179708;1,008698915639733
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 2;tempo_pos;1,005171975625217;1,002795498560873;1,007554084588831
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 0;pandemia;0,598427255228517;0,345940255248990;1,035193720206353
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 1;pandemia;0,843702018906307;0,739840822520388;0,962143578779017
+obitos;Ordem de vizinhança;nb2;TRUE;Ordem 2;pandemia;0,749215511680210;0,677536425097435;0,828477794181347
+obitos;Mineração;poisson;TRUE;Sem mineração;tempo;0,999780810771730;0,998138297943602;1,001426026480207
+obitos;Mineração;poisson;TRUE;Com mineração;tempo;0,999748694020480;0,998168386877944;1,001331503116292
+obitos;Mineração;poisson;TRUE;Sem mineração;rompimento;0,924902375212948;0,836424220663607;1,022739875939815
+obitos;Mineração;poisson;TRUE;Com mineração;rompimento;0,873422574842037;0,791965713705647;0,963257601991634
+obitos;Mineração;poisson;TRUE;Sem mineração;tempo_pos;1,005681053314496;1,002989835258018;1,008379492435808
+obitos;Mineração;poisson;TRUE;Com mineração;tempo_pos;1,004871006274335;1,002255294190461;1,007493544912027
+obitos;Mineração;poisson;TRUE;Sem mineração;pandemia;0,771525141647168;0,689594310444040;0,863190190490974
+obitos;Mineração;poisson;TRUE;Com mineração;pandemia;0,785875269155408;0,703051583201461;0,878456081213476

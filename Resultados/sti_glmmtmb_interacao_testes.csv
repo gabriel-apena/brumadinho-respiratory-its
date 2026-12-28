@@ -1,0 +1,21 @@
+desfecho;comparacao;familia;convergiu;termo;qui_quadrado;gl;p
+internacoes;Ordem de vizinhança;nb2;TRUE;tempo;4,48524636515681e+00;2;0,10617961024028985
+internacoes;Ordem de vizinhança;nb2;TRUE;rompimento;7,87259934498150e-02;2;0,96140166014442419
+internacoes;Ordem de vizinhança;nb2;TRUE;tempo_pos;1,08821760924397e+01;2;0,00433476428007556
+internacoes;Ordem de vizinhança;nb2;TRUE;pandemia;7,12147524340187e+00;2;0,02841785535460430
+internacoes;Ordem de vizinhança;nb2;TRUE;todas (razão de verossimilhança);1,81006569670062e+01;8;0,02048437739042834
+internacoes;Mineração;nb2;TRUE;tempo;1,83862932206804e-01;1;0,66807430176812055
+internacoes;Mineração;nb2;TRUE;rompimento;7,08160257207254e-02;1;0,79015233243651184
+internacoes;Mineração;nb2;TRUE;tempo_pos;1,64078196714828e-01;1;0,68542924050111842
+internacoes;Mineração;nb2;TRUE;pandemia;2,76145958610175e-01;1;0,59923849104127103
+internacoes;Mineração;nb2;TRUE;todas (razão de verossimilhança);1,95189585248590e+00;4;0,74460628233813198
+obitos;Ordem de vizinhança;nb2;TRUE;tempo;2,64638906428577e+00;2;0,26628329126956496
+obitos;Ordem de vizinhança;nb2;TRUE;rompimento;1,05837223068368e+00;2;0,58908422123418180
+obitos;Ordem de vizinhança;nb2;TRUE;tempo_pos;4,17474607636702e-02;2;0,97934261798088573
+obitos;Ordem de vizinhança;nb2;TRUE;pandemia;2,92098349053903e+00;2;0,23212210171457187
+obitos;Ordem de vizinhança;nb2;TRUE;todas (razão de verossimilhança);8,91261018889054e+00;8;0,34972166371925528
+obitos;Mineração;poisson;TRUE;tempo;7,63716928895772e-04;1;0,97795292429569924
+obitos;Mineração;poisson;TRUE;rompimento;6,48302877751552e-01;1;0,42072009926425163
+obitos;Mineração;poisson;TRUE;tempo_pos;1,78933009048260e-01;1;0,67229180362200458
+obitos;Mineração;poisson;TRUE;pandemia;5,30208264339584e-02;1;0,81788778566753428
+obitos;Mineração;poisson;TRUE;todas (razão de verossimilhança);5,18859267904918e+00;4;0,26848825725590264

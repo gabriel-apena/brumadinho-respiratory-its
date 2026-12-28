@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "Code and data: respiratory hospitalizations and deaths after the 2019 Brumadinho dam collapse (interrupted time series)"
+authors:
+  - family-names: "Menezes"
+    given-names: "Gabriel Acácio Pena de"
+  - family-names: "Simões"
+    given-names: "Taynãna César"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-28"
+# doi: "TO BE COMPLETED (Zenodo)"

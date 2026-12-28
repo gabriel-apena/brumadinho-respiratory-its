@@ -1,0 +1,18 @@
+ Family: poisson  ( log )
+Formula:          
+observados ~ tempo + rompimento + tempo_pos + pandemia + offset(log(esperados))
+Data: dados
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+  18965.7   18998.0   -9477.8   18955.7      4747 
+
+
+Conditional model:
+              Estimate Std. Error z value Pr(>|z|)    
+(Intercept) -0.0566987  0.0145178  -3.905  9.4e-05 ***
+tempo       -0.0010459  0.0003456  -3.026  0.00248 ** 
+rompimento  -0.0435902  0.0212798  -2.048  0.04052 *  
+tempo_pos    0.0049190  0.0005661   8.690  < 2e-16 ***
+pandemia    -0.2280064  0.0242039  -9.420  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
